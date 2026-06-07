@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "XorFileProcessor",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "XorFileProcessor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XorFileProcessor-Debug-5615561deb14ef00d27b.json",
+					"name" : "XorFileProcessor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "XorFileProcessor_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XorFileProcessor_autogen-Debug-111538f0ddb70739b34d.json",
+					"name" : "XorFileProcessor_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "XorFileProcessor_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-XorFileProcessor_autogen_timestamp_deps-Debug-c925c78c0ff5e16bcc80.json",
+					"name" : "XorFileProcessor_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/salamakhanikita/Desktop/DreamJob_\u0422\u0435\u0441\u0442\u043e\u0432\u043e\u0435/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug",
+		"source" : "/Users/salamakhanikita/Desktop/DreamJob_\u0422\u0435\u0441\u0442\u043e\u0432\u043e\u0435/XorFileProcessor"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

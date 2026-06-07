@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_XorFileProcessor_FILE /Users/salamakhanikita/Desktop/DreamJob_Тестовое/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug/XorFileProcessor)
+set(__QT_DEPLOY_TARGET_XorFileProcessor_TYPE EXECUTABLE)

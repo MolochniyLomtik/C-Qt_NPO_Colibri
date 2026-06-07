@@ -1,0 +1,5 @@
+/Users/salamakhanikita/Desktop/DreamJob_Тестовое/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug/CMakeFiles/XorFileProcessor.dir
+/Users/salamakhanikita/Desktop/DreamJob_Тестовое/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/salamakhanikita/Desktop/DreamJob_Тестовое/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/salamakhanikita/Desktop/DreamJob_Тестовое/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug/CMakeFiles/XorFileProcessor_autogen_timestamp_deps.dir
+/Users/salamakhanikita/Desktop/DreamJob_Тестовое/XorFileProcessor/build/Qt_6_11_1_for_macOS-Debug/CMakeFiles/XorFileProcessor_autogen.dir
